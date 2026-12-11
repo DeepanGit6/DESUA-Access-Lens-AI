@@ -4,4 +4,3 @@ client/.env
 .DS_Store
 playwright-report/
 test-results/
-node_modules
