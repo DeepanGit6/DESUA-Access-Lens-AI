@@ -25,7 +25,7 @@ export async function explainIssue(issue) {
     const ai = new GoogleGenAI({
   apiKey,
   httpOptions: {
-    timeout: 15000,
+    timeout: 60000,
     retryOptions: {
       attempts: 1
     }
