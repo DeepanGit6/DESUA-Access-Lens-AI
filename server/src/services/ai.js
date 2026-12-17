@@ -49,7 +49,7 @@ export async function explainIssue(issue) {
     };
 
     const response = await ai.models.generateContent({
-      model: process.env.GEMINI_MODEL || "gemini-3.5-flash-lite",
+      model: process.env.GEMINI_MODEL || "gemini-3.8-flash",
       contents: `
 Explain this accessibility finding in simple, professional English.
 
