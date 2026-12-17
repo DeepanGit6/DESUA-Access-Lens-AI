@@ -22,7 +22,15 @@ export async function explainIssue(issue) {
   }
 
   try {
-    const ai = new GoogleGenAI({ apiKey });
+    const ai = new GoogleGenAI({
+  apiKey,
+  httpOptions: {
+    timeout: 15000,
+    retryOptions: {
+      attempts: 1
+    }
+  }
+});
 
     const safeIssue = {
       id: String(issue.id || "Unknown").slice(0, 150),
